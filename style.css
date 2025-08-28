@@ -1,0 +1,52 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+.main{
+    width: 100%;
+    height: 100vh;
+    padding: 20px;
+    background-color: orange;
+    border: 4px solid rgb(193, 176, 255);
+}
+.img{
+    width: 100%;
+    height: 30%;
+}
+.i{
+    border-radius: 20px;
+}
+.head{
+    width: 100%;
+    height: 10%;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+button{
+    background-color: white;
+    color: orange;
+    padding: 8px;
+    border-radius: 10px;
+    border: none;
+}
+.content{
+    width: 100%;
+    height: 30%;
+    color: white;
+}
+.similar{
+    width: 100%;
+    height: 30%;
+    color: white;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-evenly;
+}
+.box{
+    width: 30%;
+    height: 80%;
+    border-radius: 20px;
+}
